@@ -122,3 +122,6 @@ yarn deploy
 ```
 
 Основано на [этой статье](https://dev.to/anitaparmar26/webpack-5-guide-for-beginners-314c).
+
+
+https://alexandrtsoy89.github.io/project-7-web-core-2.2/
